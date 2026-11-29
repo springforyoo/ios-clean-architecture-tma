@@ -20,7 +20,7 @@ let project = Project(
                 "CleanArchitectureTMA/Sources",
                 "CleanArchitectureTMA/Resources",
             ],
-            dependencies: []
+            dependencies: [ .external(name: "ComposableArchitecture"), ]
         ),
         .target(
             name: "CleanArchitectureTMATests",
