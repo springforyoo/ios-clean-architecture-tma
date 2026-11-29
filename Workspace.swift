@@ -5,5 +5,6 @@ let workspace = Workspace(
     name: "CleanArchitectureTMA",
     projects: [
         "Projects/App",
+        "Projects/Domain"
     ]
 )
