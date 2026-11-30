@@ -3,5 +3,8 @@ import ProjectDescriptionHelpers
 
 let project = Project.module(
     name: "Domain",
-    dependencies: [ ]
+    dependencies: [
+        .project(target: "DomainEntity", path: "Entity"),
+        .project(target: "DomainRepository", path: "Repository"),
+    ]
 )
