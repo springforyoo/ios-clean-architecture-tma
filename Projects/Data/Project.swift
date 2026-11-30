@@ -1,18 +1,10 @@
 import ProjectDescription
+import ProjectDescriptionHelpers
 
-let project = Project(
+let project = Project.module(
     name: "Data",
-    targets: [
-        .target(
-            name: "Data",
-            destinations: .iOS,
-            product: .staticFramework,
-            bundleId: "dev.tuist.CleanArchitectureTMA.Data",
-            sources: ["Sources/**"],
-            dependencies: [
-                .project(target: "Domain", path: "../Domain"),
-                .project(target: "Core", path: "../Core"),
-            ]
-        ),
+    dependencies: [
+        .project(target: "Domain", path: "../Domain"),
+        .project(target: "Core", path: "../Core"),
     ]
 )

@@ -1,16 +1,8 @@
 import ProjectDescription
+import ProjectDescriptionHelpers
 
-let project = Project(
+let project = Project.module(
     name: "Core",
-    targets: [
-        .target(
-            name: "Core",
-            destinations: .iOS,
-            product: .staticFramework,
-            bundleId: "dev.tuist.CleanArchitectureTMA.Core",
-            sources: ["Sources/**"],
-            dependencies: [
-            ]
-        ),
-    ]
+    dependencies: [ ]
 )
+
