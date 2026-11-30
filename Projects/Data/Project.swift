@@ -4,7 +4,6 @@ import ProjectDescriptionHelpers
 let project = Project.module(
     name: "Data",
     dependencies: [
-        .project(target: "Domain", path: "../Domain"),
-        .project(target: "Core", path: "../Core"),
+        .project(target: "DataRepository", path: "Repository"),
     ]
 )
