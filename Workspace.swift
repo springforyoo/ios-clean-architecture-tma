@@ -8,5 +8,6 @@ let workspace = Workspace(
         "Projects/Domain",
         "Projects/Data",
         "Projects/Core",
+        "Projects/Shared",
     ]
 )
